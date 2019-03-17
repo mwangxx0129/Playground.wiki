@@ -18,4 +18,5 @@ JAVA 9
 - JPMS module
 - Jshell
 - Collection Factory Methods
+- Reactive Streams (Reactive Architecture, Reactive Architecture)
 
